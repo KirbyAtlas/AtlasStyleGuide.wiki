@@ -2,8 +2,8 @@ We are using this space to communicate working standards, behaviors and controls
 
 ###Style-guides
 
-*Shore Style Guide
-*Boat Style Guide
+    *Shore Style Guide
+    *Boat Style Guide
 
 ###How-tos
 ###Configuration and Set Up
