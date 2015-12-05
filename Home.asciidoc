@@ -1,5 +1,3 @@
-We are using this space to communicate working standards, behaviors and controls used in the Atlas Applications.
-
 ###Styleguides
 
     * [Shore Styleguide](https://github.com/KirbyAtlas/AtlasStyleGuide/wiki/Styleguide:-Shore)
